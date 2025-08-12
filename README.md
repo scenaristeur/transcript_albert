@@ -11,6 +11,11 @@ Ce projet permet de transcrire des fichiers audio en utilisant l'API Albert. Sou
 - Un fichier `.env` configuré avec votre clé API Albert.
 
 ## Installation de l'environnement virtuel
+0. clonez le dépôt
+   ```bash
+   git clone https://github.com/scenaristeur/transcript_albert.git
+   cd transcript_albert
+   ```
 
 1. Créez un environnement virtuel :
    ```bash

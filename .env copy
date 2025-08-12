@@ -1,0 +1,4 @@
+ALBERT_API_KEY=sk-....
+MODEL_NAME=albert-large
+ALBERT_API_BASE=https://albert.api.etalab.gouv.fr/v1
+
